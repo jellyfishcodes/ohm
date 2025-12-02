@@ -1,0 +1,35 @@
+body {
+    font-family: 'Segoe UI', sans-serif; /* Clean font for mobile */
+    margin: 0;
+    padding: 10px;
+}
+
+/* Main Header Band (Page 1) */
+.header-band {
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+.header-band.blue { background-color: var(--theme-blue); }
+
+/* Subheaders (Page 1) */
+.sub-header {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+.sub-header.blue-text { color: var(--theme-blue); }
+
+/* The Red Dashed Question Box (Page 3) */
+.question-box {
+    border: 2px dashed var(--theme-red);
+    color: var(--theme-red);
+    font-weight: 600;
+    padding: 15px;
+    border-radius: 15px; /* Rounded corners like PDF */
+    margin: 20px 0;
+    line-height: 1.4;
+}
